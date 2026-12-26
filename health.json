@@ -1,0 +1,21 @@
+{
+  "generatedAt": "2026-12-24T13:27:11.152Z",
+  "ok": [
+    "MAS Singapore Savings Bonds",
+    "MAS T-bills",
+    "HKD HIBOR 1M (daily)",
+    "HKD HIBOR 3M to 12M (monthly bulletin)",
+    "DBS SGD fixed deposit board rates",
+    "UOB SGD time deposit",
+    "Citibank SG time deposit",
+    "Standard Chartered SG time deposit",
+    "BOC HK time deposit promotion",
+    "Standard Chartered HK board rates",
+    "DBS HK online time deposit",
+    "Mox time deposit"
+  ],
+  "failed": [],
+  "held": [],
+  "invalid": [],
+  "unverified": []
+}
